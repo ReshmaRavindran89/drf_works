@@ -1,0 +1,88 @@
+# api call for listing all restaurants :-
+###
+GET http://127.0.0.1:8000/api/restaurants/
+Accept: application/json
+
+# api call for adding restaurant :-
+###
+POST http://127.0.0.1:8000/api/restaurants/
+Content-Type: application/json
+
+{
+    "name":"mariya",
+    "location":"kannur",
+    "contact":9635275214
+}
+
+# api call for retrive restaurant details:-
+###
+GET http://127.0.0.1:8000/api/restaurants/1/
+Accept: application/json
+
+# api call for updating restaurant details :-
+###
+PUT http://127.0.0.1:8000/api/restaurants/1/
+Content-Type: application/json
+
+{
+   "id": 8,
+      "restaurant": "arya updated",
+      "name": "poratta",
+      "description": "poratta",
+      "price": "25.00",
+      "quantity": 1,
+      "is_available": true,
+      "created_at": "2026-04-28T14:29:27.507236Z",
+      "location":"guruvayoor",
+      "contact":3562415689
+
+}
+
+# api call for deleting restauarant detail:-
+###
+DELETE http://127.0.0.1:8000/api/restaurants/2/
+Accept: application/json
+
+
+# api call for adding dish :-
+###
+POST http://127.0.0.1:8000/api/restaurants/1/dish/
+Content-Type: application/json
+
+{
+  "name":"uli vada",
+  "description":"uli vada",
+  "price":50,
+  "quantity":1
+
+
+}
+
+# api call for fetching/retrieve dish :-
+###
+GET http://127.0.0.1:8000/api/dish/1/
+Accept: application/json
+
+# api call for updating dish :-
+###
+PUT http://127.0.0.1:8000/api/dish/4/
+Content-Type: application/json
+
+{
+  "id": 1,
+  "restaurant": "drisha",
+  "name": "vada",
+  "description": "vada",
+  "price": "25.00",
+  "quantity": 1,
+  "is_available": true,
+  "created_at": "2026-04-28T08:40:54.734946Z",
+  "detail":"fhhjkg"
+}
+
+# api call for deleting dish :-
+###
+DELETE http://127.0.0.1:8000/api/dish/1/
+Accept: application/json
+
+

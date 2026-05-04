@@ -1,0 +1,27 @@
+# api call for create user :-
+###
+POST http://127.0.0.1:8000/signup/
+Content-Type: application/json
+
+{
+    "username":"update",
+    "email":"update@gmail.com",
+    "password":"update@123"
+}
+
+# api call for creating expenses
+###
+POST http://127.0.0.1:8000/expenses/
+Content-Type: application/json
+Authorization: Basic update:update@123
+
+{
+    "title":"foods",
+    "amount":550,
+    "category":"other",
+    "payment_method":"upi",
+    "priority":"need"
+
+}
+
+

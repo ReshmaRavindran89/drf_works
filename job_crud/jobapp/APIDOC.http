@@ -1,0 +1,11 @@
+# api call for listing job details :-
+###
+GET http://127.0.0.1:8000/api/jobs/
+Accept: application/json
+
+
+# api call for creating job details :-
+###
+POST http://127.0.0.1:8000/api/jobs/
+Content-Type: application/json
+

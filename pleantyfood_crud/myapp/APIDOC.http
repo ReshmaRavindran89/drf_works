@@ -1,0 +1,51 @@
+# api call for listing all foods :-
+###
+GET http://127.0.0.1:8000/api/foodshares/
+Accept: application/json
+
+# api call for adding food detail :-
+###
+POST http://127.0.0.1:8000/api/foodshares/
+Content-Type: application/json
+
+{
+   
+    "title": "Wedding Food - Veg Meals",
+  "description": "Fresh vegetarian meals available after wedding function",
+  "quantity": "100 plates",
+  "food_type": "veg",
+  "prepared_for": "wedding",
+  "location": "Perumbavoor",
+  "contact_phone": "9876543210",
+  "available_until": "2026-04-22T18:00:00",
+  "status":"available",
+  "created_at":"2026-04-23T10:15:30Z"
+}
+
+# api call for fetching food detail using id :-
+###
+GET http://127.0.0.1:8000/api/foodshares/3/
+Accept:application/json
+
+# api call for updating food detail using id :-
+###
+PUT http://127.0.0.1:8000/api/foodshares/3/
+Content-Type: application/json
+
+{
+    "title": "Party Food - Non Veg",
+  "description": "Chicken biryani and fried rice available",
+  "quantity": "80 plates",
+  "food_type": "non_veg",
+  "prepared_for": "party",
+  "location": "Kozhikode",
+  "contact_phone": "9123456780",
+  "available_until": "2026-04-23T20:00:00Z",
+  "status": "collected",
+  "created_at": "2026-04-22T19:19:49.725943Z"
+}
+
+# api call for deleting food detail using id :-
+###
+DELETE http://127.0.0.1:8000/api/foodshares/2/
+Accept: application/json

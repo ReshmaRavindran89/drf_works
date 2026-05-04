@@ -1,0 +1,60 @@
+
+
+# api call for listing all leads :-
+###
+GET http://127.0.0.1:8000/api/leads/
+Accept: application/json
+
+
+# api call for creating lead :-
+###
+POST http://127.0.0.1:8000/api/leads/
+Content-Type: application/json
+
+{
+    "name": "Vishal R",
+    "email": "vishal@gmail.com",
+    "phone": "9012345678",
+    "course": "Django REST Framework",
+    "qualification": "B.Tech IT",
+    "source": "Website",
+    "status": "joined",
+    "follow_up_date": "2026-04-24",
+    "notes": "Joined after demo class",
+    "assigned_counselor": "Rahul",
+    "priority": "hot"
+
+}
+
+# api call for fetching single lead :-
+###
+GET http://127.0.0.1:8000/api/leads/2/
+Accept: application/json
+
+
+# api call for updating lead :-
+###
+PUT  http://127.0.0.1:8000/api/leads/2/
+Content-Type: application/json
+
+{
+    "id": 2,
+  "name": "Sneha Nair",
+  "email": "sneha@gmail.com",
+  "phone": "9123456780",
+  "course": "python full Stack",
+  "qualification": "B.Sc Computer Science",
+  "source": "Website",
+  "status": "new",
+  "follow_up_date": "2026-04-27",
+  "notes": "Asked about placement support",
+  "assigned_counselor": "Rahul",
+  "priority": "hot",
+  "created_at": "2026-04-23T20:08:43.947365Z",
+  "updated_at": "2026-04-23T20:08:43.947393Z"
+}
+
+# api call for deleting lead :-
+###
+DELETE http://127.0.0.1:8000/api/leads/2/
+Accept: application/json

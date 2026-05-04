@@ -1,0 +1,81 @@
+# api call for listing all movies :-
+###
+GET http://127.0.0.1:8000/api/movies/
+Accept: application/json
+
+# api call for adding movie :-
+###
+POST http://127.0.0.1:8000/api/movies/
+Content-Type: application/json
+
+{
+    "title": "Premam",
+  "year": "2015",
+  "actor": "Nivin Pauly",
+  "language": "Malayalam",
+  "rating": 8.5,
+  "runtime": 150
+}
+
+# api call for retrive movie details:-
+###
+GET http://127.0.0.1:8000/api/movies/2/
+Accept: application/json
+
+# api call for updating movie details :-
+###
+PUT http://127.0.0.1:8000/api/movies/2/
+Content-Type: application/json
+
+{
+    "title": "Premam",
+  "year": "2016",
+  "actor": "Nivin Pauly",
+  "language": "Malayalam",
+  "rating": 9.5,
+  "runtime": 150
+}
+
+# api call for deleting movies detail:-
+###
+DELETE http://127.0.0.1:8000/api/movies/1/
+Accept: application/json
+
+
+# api call for adding song :-
+###
+POST http://127.0.0.1:8000/api/movie/1/songs/
+Content-Type: application/json
+
+{
+  "id": 2,
+  "title": "Aluva Puzha",
+  "track_no": 2,
+  "singer": "Vineeth Sreenivasan",
+  "language": "Malayalam",
+  "movie": 1
+}
+
+# api call for fetching/retrieve song :-
+###
+GET http://127.0.0.1:8000/api/songs/1/
+Accept: application/json
+
+# api call for updating song :-
+###
+PUT http://127.0.0.1:8000/api/songs/1/
+Content-Type: application/json
+
+{
+  "id": 2,
+  "title": "Aluva Puzha updated",
+  "track_no": 2,
+  "singer": "Vineeth Sreenivasan",
+  "language": "Malayalam",
+  "movie": 1
+}
+
+# api call for deleting song :-
+###
+DELETE http://127.0.0.1:8000/api/songs/1/
+Accept: application/json
